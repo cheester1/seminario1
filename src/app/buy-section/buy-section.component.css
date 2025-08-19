@@ -1,0 +1,128 @@
+
+/* SECTION 4: BUY */
+.buy-section {
+  margin: 80px 0 0 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.buy-row {
+  display: flex;
+  gap: 68px;
+  width: 100%;
+  max-width: 1050px;
+  justify-content: center;
+}
+.buy-left {
+  flex: 1;
+  position: relative;
+  min-width: 360px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+.buy-left h2 {
+  color: #223424;
+  font-size: 2.2rem;
+  margin-bottom: 16px;
+}
+.buy-bg-text, .buy-bg-text2 {
+  position: absolute;
+  font-size: 7rem;
+  font-weight: 600;
+  color: transparent;
+  -webkit-text-stroke: 2px #eaeaea;
+  left: 0;
+  top: 0;
+  pointer-events: none;
+  z-index: 0;
+  font-family: 'Montserrat', 'Arial', sans-serif;
+}
+.buy-bg-text2 {
+  left: 0;
+  top: 90px;
+}
+.buy-left p {
+  font-size: 1.12em;
+  color: #405c46;
+  margin-top: 140px;
+}
+.buy-right {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  position: relative;
+}
+.buy-main-img {
+  width: 260px;
+  z-index: 2;
+  margin-bottom: 24px;
+}
+.buy-right .deco-green {
+  position: absolute;
+  left: 170px;
+  top: 120px;
+  width: 44px;
+  height: 44px;
+  border-radius: 10px;
+  background: #eaf8f0;
+  z-index: 1;
+}
+.buy-price-block {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 10px;
+}
+.buy-title {
+  color: #223424;
+  font-size: 1.08em;
+  font-weight: 500;
+  margin-bottom: 8px;
+}
+.buy-price {
+  font-size: 2.5em;
+  font-weight: 700;
+  color: #38846c;
+  margin-bottom: 10px;
+}
+.shop-now-btn {
+  background: #38846c;
+  color: #fff;
+  border: none;
+  border-radius: 22px;
+  padding: 10px 38px;
+  font-size: 1.24em;
+  cursor: pointer;
+  margin-bottom: 10px;
+}
+.shop-now-btn:hover {
+  background: #223424;
+}
+.buy-thumbs {
+  display: flex;
+  gap: 14px;
+  margin-top: 12px;
+}
+.buy-thumbs img {
+  width: 52px;
+  border-radius: 14px;
+  box-shadow: 0 2px 8px #0001;
+}
+
+.buy-bottom-row {
+  display: flex;
+  gap: 38px;
+  width: 100%;
+  max-width: 1050px;
+  justify-content: space-between;
+  margin-top: 32px;
+}
+.buy-bottom-left,
+.buy-bottom-mid,
+.buy-bottom-right {
+  color: #223424;
+  font-size: 1.08em;
+  font-weight: 500;
+}

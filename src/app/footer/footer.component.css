@@ -1,0 +1,151 @@
+
+/* FOOTER */
+.footer {
+  background: #fff;
+  padding: 42px 0 0 0;
+  text-align: left;
+  margin-top: 80px;
+  border-radius: 0 0 40px 40px;
+  box-shadow: 0 2px 24px 0 rgba(67,84,68,0.08);
+  position: relative;
+}
+.footer-subscribe-row {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  margin-bottom: 28px;
+  margin-left: 44px;
+}
+.footer-subscribe-row h2 {
+  color: #223424;
+  font-size: 2.2rem;
+  font-weight: 700;
+  margin: 0;
+}
+.footer-arrow img {
+  width: 38px;
+  height: 38px;
+  opacity: 0.7;
+}
+.footer-links-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 48px;
+  width: 100%;
+  max-width: 1050px;
+  margin: 0 auto;
+  margin-bottom: 38px;
+}
+.footer-links {
+  display: flex;
+  gap: 60px;
+}
+.footer-block {
+  min-width: 160px;
+}
+.footer-block h4 {
+  color: #223424;
+  font-size: 1.18em;
+  margin-bottom: 10px;
+}
+.footer-block ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.footer-block ul li {
+  color: #405c46;
+  margin-bottom: 8px;
+  font-size: 1.04em;
+}
+.footer-questions h4 {
+  color: #223424;
+  font-size: 1.18em;
+  margin-bottom: 10px;
+}
+.footer-questions ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.footer-questions ul li {
+  color: #38846c;
+  margin-bottom: 8px;
+  font-size: 1.04em;
+  cursor: pointer;
+  transition: text-decoration 0.2s;
+}
+.footer-questions ul li:hover {
+  text-decoration: underline;
+}
+.arrow-link {
+  font-size: 1.15em;
+  margin-left: 8px;
+  color: #223424;
+}
+
+.footer-bottom-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #fff;
+  width: 100%;
+  max-width: 1100px;
+  margin: 0 auto;
+  border-top: 1px solid #eaeaea;
+  padding: 16px 0;
+}
+.footer-meta span {
+  color: #405c46;
+  font-size: 1em;
+  margin-right: 18px;
+}
+.footer-copyright {
+  color: #223424;
+  font-size: 1em;
+  font-weight: 500;
+}
+.footer-social img {
+  width: 24px;
+  height: 24px;
+  margin-left: 10px;
+  opacity: 0.8;
+  transition: opacity 0.2s;
+}
+.footer-social img:hover {
+  opacity: 1;
+}
+
+/* Decorative squares for footer */
+.footer .deco-square {
+  position: absolute;
+  z-index: 1;
+}
+.footer .deco-yellow {
+  left: 92px;
+  bottom: 22px;
+  width: 32px;
+  height: 32px;
+  background: #fffecb;
+}
+.footer .deco-blue {
+  left: 290px;
+  bottom: 18px;
+  width: 32px;
+  height: 32px;
+  background: #e3f1ff;
+}
+.footer .deco-pink {
+  right: 220px;
+  bottom: 24px;
+  width: 32px;
+  height: 32px;
+  background: #ffe3fa;
+}
+.footer .deco-green {
+  right: 90px;
+  bottom: 18px;
+  width: 32px;
+  height: 32px;
+  background: #eaf8f0;
+}

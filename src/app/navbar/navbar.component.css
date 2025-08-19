@@ -1,0 +1,98 @@
+.header {
+  background: #fff;
+  border-radius: 0 0 30px 30px;
+  box-shadow: 0 2px 24px 0 rgba(67,84,68,0.05);
+}
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 24px 16px 20px 16px;
+  min-width: 0;
+  max-width: 100vw;
+  box-sizing: border-box;
+}
+.nav-brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.nav-brand img.brand-logo {
+  height: 32px;
+}
+.brand-text {
+  font-weight: 700;
+  font-size: 20px;
+  color: #223424;
+  letter-spacing: 1px;
+}
+
+.nav-links {
+  display: flex;
+  gap: 22px;
+  list-style: none;
+  font-weight: 500;
+  font-size: 18px;
+  margin: 0;
+  background: #eaf8f0;
+  border-radius: 28px;
+  padding: 6px 10px;
+  flex-wrap: wrap;
+}
+.nav-links li a {
+  color: #223424;
+  text-decoration: none;
+  padding: 6px 18px;
+  border-radius: 24px;
+  transition: background 0.2s;
+}
+.nav-links li a:hover {
+  background: #c1e2c9;
+  border: #223424 solid 1px;
+}
+
+/* ICONS GROUP */
+.nav-icons-group {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+.nav-icon-bg {
+  background: #b5d8be;
+  border-radius: 50%;
+  padding: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+}
+.nav-icon-bg .icon {
+  height: 24px;
+  width: 24px;
+  display: block;
+}
+
+
+@media (max-width: 900px) {
+  .navbar {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 16px 8px 12px 8px;
+  }
+  .nav-links {
+    font-size: 16px;
+    gap: 12px;
+    padding: 5px 5px;
+    margin-top: 8px;
+  }
+  .nav-icons-group {
+    gap: 10px;
+    margin-top: 8px;
+  }
+  .nav-brand img.brand-logo {
+    height: 24px;
+  }
+  .brand-text {
+    font-size: 16px;
+  }
+}
